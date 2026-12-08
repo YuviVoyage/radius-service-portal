@@ -1,0 +1,7 @@
+{
+  "name": "radius-service-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RADIUS Service Portal – product registration, complaints and service tracking for RADIUS solar inverters",
+  "engines": { "node": ">=18" }
+}
